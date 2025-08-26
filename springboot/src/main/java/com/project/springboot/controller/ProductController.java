@@ -23,7 +23,7 @@ public class ProductController {
     public ResponseEntity<List<Product>> getProducts() {
         return new ResponseEntity<>(productService.getAllProducts(), HttpStatus.OK);
     }
-    /*
+    
     @GetMapping("/product/{id}")
     public ResponseEntity<Product> getProductById(@PathVariable int id) {
         Product product = productService.getProductById(id);
@@ -34,8 +34,8 @@ public class ProductController {
         }
     }
 
-     */
-/*
+     
+
     @GetMapping("/product/{productId}/image")
     public ResponseEntity<byte[]> getProductImage(@PathVariable int productId) {
         Product product = productService.getProductById(productId);
@@ -93,5 +93,5 @@ public class ProductController {
         return new ResponseEntity<>(products, HttpStatus.OK);
     }
 
-     */
+    
 }
